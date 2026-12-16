@@ -62,7 +62,7 @@ I build scalable SaaS and enterprise platforms with **React/TypeScript** and **J
 
 My work account [@karlobathan-medirecords](https://github.com/karlobathan-medirecords?tab=overview&from=2025-12-01&to=2025-12-31) shows my contribution history from my time there (mostly private repos).
 
-[![Medirecords contribution streak](https://streak-stats.demolab.com/?user=karlobathan-medirecords&theme=github-dark-blue)](https://github.com/karlobathan-medirecords?tab=overview&from=2025-12-01&to=2025-12-31)
+[![Medirecords contribution streak](https://streak-stats.demolab.com/?user=karlobathan-medirecords&theme=github-dark-blue&hide_current_streak=true)](https://github.com/karlobathan-medirecords?tab=overview&from=2025-12-01&to=2025-12-31)
 
 ## How I work
 

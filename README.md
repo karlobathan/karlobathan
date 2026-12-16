@@ -58,6 +58,12 @@ I build scalable SaaS and enterprise platforms with **React/TypeScript** and **J
 ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
+## Previously at Medirecords
+
+My work account [@karlobathan-medirecords](https://github.com/karlobathan-medirecords?tab=overview&from=2025-12-01&to=2025-12-31) shows my contribution history from my time there (mostly private repos).
+
+[![Medirecords contribution streak](https://streak-stats.demolab.com/?user=karlobathan-medirecords&theme=github-dark-blue)](https://github.com/karlobathan-medirecords?tab=overview&from=2025-12-01&to=2025-12-31)
+
 ## How I work
 
 - **Understand the problem first**, then write the code

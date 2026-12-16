@@ -64,8 +64,8 @@ My work account [@karlobathan-medirecords](https://github.com/karlobathan-medire
 
 <a href="https://github.com/karlobathan-medirecords?tab=overview&from=2025-12-01&to=2025-12-31">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/medirecords-2025-dark.svg">
-    <img alt="350 contributions in 2025 on @karlobathan-medirecords" src="assets/medirecords-2025-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/medirecords-contributions-dark.svg">
+    <img alt="1,688 contributions from 2021 to 2025 on @karlobathan-medirecords" src="assets/medirecords-contributions-light.svg">
   </picture>
 </a>
 

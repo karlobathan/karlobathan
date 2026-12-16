@@ -62,7 +62,28 @@ I build scalable SaaS and enterprise platforms with **React/TypeScript** and **J
 
 My work account [@karlobathan-medirecords](https://github.com/karlobathan-medirecords?tab=overview&from=2025-12-01&to=2025-12-31) shows my contribution history from my time there (mostly private repos).
 
-[![Medirecords contribution streak](https://streak-stats.demolab.com/?user=karlobathan-medirecords&theme=github-dark-blue&hide_current_streak=true)](https://github.com/karlobathan-medirecords?tab=overview&from=2025-12-01&to=2025-12-31)
+<a href="https://github.com/karlobathan-medirecords">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/medirecords-stats-dark.svg">
+    <img alt="1,801 total contributions; longest streak 6 days" src="assets/medirecords-stats-light.svg">
+  </picture>
+</a>
+
+<a href="https://github.com/karlobathan-medirecords?tab=overview&from=2025-12-01&to=2025-12-31">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/medirecords-contributions-dark.svg">
+    <img alt="1,801 contributions from 2021 to 2026 on @karlobathan-medirecords" src="assets/medirecords-contributions-light.svg">
+  </picture>
+</a>
+
+**Achievements earned there**
+
+<a href="https://github.com/karlobathan-medirecords?tab=achievements"><img src="assets/achievement-pair-extraordinaire.png" width="64" alt="Pair Extraordinaire x3" title="Pair Extraordinaire x3"></a>
+<a href="https://github.com/karlobathan-medirecords?tab=achievements"><img src="assets/achievement-pull-shark.png" width="64" alt="Pull Shark x3" title="Pull Shark x3"></a>
+<a href="https://github.com/karlobathan-medirecords?tab=achievements"><img src="assets/achievement-yolo.png" width="64" alt="YOLO" title="YOLO"></a>
+<a href="https://github.com/karlobathan-medirecords?tab=achievements"><img src="assets/achievement-quickdraw.png" width="64" alt="Quickdraw" title="Quickdraw"></a>
+
+Pair Extraordinaire ×3 · Pull Shark ×3 · YOLO · Quickdraw
 
 ## How I work
 

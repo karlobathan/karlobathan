@@ -73,10 +73,10 @@ My work account [@karlobathan-medirecords](https://github.com/karlobathan-medire
 
 **Achievements earned there**
 
-<a href="https://github.com/karlobathan-medirecords?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/pair-extraordinaire-default.png" width="64" alt="Pair Extraordinaire x3" title="Pair Extraordinaire x3"></a>
-<a href="https://github.com/karlobathan-medirecords?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="64" alt="Pull Shark x3" title="Pull Shark x3"></a>
-<a href="https://github.com/karlobathan-medirecords?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="64" alt="YOLO" title="YOLO"></a>
-<a href="https://github.com/karlobathan-medirecords?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="64" alt="Quickdraw" title="Quickdraw"></a>
+<a href="https://github.com/karlobathan-medirecords?tab=achievements"><img src="assets/achievement-pair-extraordinaire.png" width="64" alt="Pair Extraordinaire x3" title="Pair Extraordinaire x3"></a>
+<a href="https://github.com/karlobathan-medirecords?tab=achievements"><img src="assets/achievement-pull-shark.png" width="64" alt="Pull Shark x3" title="Pull Shark x3"></a>
+<a href="https://github.com/karlobathan-medirecords?tab=achievements"><img src="assets/achievement-yolo.png" width="64" alt="YOLO" title="YOLO"></a>
+<a href="https://github.com/karlobathan-medirecords?tab=achievements"><img src="assets/achievement-quickdraw.png" width="64" alt="Quickdraw" title="Quickdraw"></a>
 
 Pair Extraordinaire ×3 · Pull Shark ×3 · YOLO · Quickdraw
 

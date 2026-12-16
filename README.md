@@ -62,7 +62,23 @@ I build scalable SaaS and enterprise platforms with **React/TypeScript** and **J
 
 My work account [@karlobathan-medirecords](https://github.com/karlobathan-medirecords?tab=overview&from=2025-12-01&to=2025-12-31) shows my contribution history from my time there (mostly private repos).
 
+<a href="https://github.com/karlobathan-medirecords?tab=overview&from=2025-12-01&to=2025-12-31">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/medirecords-2025-dark.svg">
+    <img alt="350 contributions in 2025 on @karlobathan-medirecords" src="assets/medirecords-2025-light.svg">
+  </picture>
+</a>
+
 [![Medirecords contribution streak](https://streak-stats.demolab.com/?user=karlobathan-medirecords&theme=github-dark-blue&hide_current_streak=true)](https://github.com/karlobathan-medirecords?tab=overview&from=2025-12-01&to=2025-12-31)
+
+**Achievements earned there**
+
+<a href="https://github.com/karlobathan-medirecords?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/pair-extraordinaire-default.png" width="64" alt="Pair Extraordinaire x3" title="Pair Extraordinaire x3"></a>
+<a href="https://github.com/karlobathan-medirecords?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="64" alt="Pull Shark x3" title="Pull Shark x3"></a>
+<a href="https://github.com/karlobathan-medirecords?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="64" alt="YOLO" title="YOLO"></a>
+<a href="https://github.com/karlobathan-medirecords?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="64" alt="Quickdraw" title="Quickdraw"></a>
+
+Pair Extraordinaire ×3 · Pull Shark ×3 · YOLO · Quickdraw
 
 ## How I work
 
